@@ -16,7 +16,7 @@ Defect	ข้อบกพร่องภายในซอฟต์แวร์�
 
 Failure	ผู้ใช้ไม่สามารถเชื่อมต่อ Outlook และ Exchange Online ได้ ทำให้ส่งและรับอีเมลไม่ได้ตามปกติ
 
-อ้างอิง: BleepingComputer – Microsoft says months-old bug caused outage
+BleepingComputer – Microsoft says months-old bug caused outage
 
 ## 4. ข้อบกพร่องหลุดจากขั้นไหนของ V-Model
 จากการวิเคราะห์เหตุการณ์ Microsoft 365 Outage โดยใช้หลักการ V-Model พบว่าข้อบกพร่องมีความเกี่ยวข้องกับขั้น Low Level Design เป็นหลัก เนื่องจากปัญหาเกิดจากการจัดการ Lock และทรัพยากรภายในซอฟต์แวร์ ซึ่งสามารถวิเคราะห์ตามขั้นตอนของ V-Model ได้ดังนี้
@@ -36,6 +36,7 @@ Failure	ผู้ใช้ไม่สามารถเชื่อมต่อ
 สรุปการวิเคราะห์: กลุ่มเห็นว่าข้อบกพร่องหลักเกี่ยวข้องกับขั้น Low Level Design และควรตรวจพบในขั้น Unit Testing ส่วนปัญหาการกระจาย Traffic และความล้มเหลวต่อเนื่องเกี่ยวข้องกับ High Level Design และควรตรวจพบในขั้น Integration Testing ทั้งนี้ Microsoft มีการทำ Load Testing แล้ว แต่รูปแบบ Traffic และ Server SKU ที่ใช้ทดสอบไม่ครอบคลุมสภาพแวดล้อมจริง จึงทำให้ไม่สามารถตรวจพบปัญหาก่อนนำระบบไปใช้งานได้
 
 ## แหล่งอ้างอิง
+- BleepingComputer – Microsoft says months-old bug caused outage
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
 
