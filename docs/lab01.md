@@ -27,11 +27,18 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 สรุปการวิเคราะห์: กลุ่มเห็นว่าข้อบกพร่องหลักเกี่ยวข้องกับขั้น Low Level Design และควรตรวจพบในขั้น Unit Testing ส่วนปัญหาการกระจาย Traffic และความล้มเหลวต่อเนื่องเกี่ยวข้องกับ High Level Design และควรตรวจพบในขั้น Integration Testing ทั้งนี้ Microsoft มีการทำ Load Testing แล้ว แต่รูปแบบ Traffic และ Server SKU ที่ใช้ทดสอบไม่ครอบคลุมสภาพแวดล้อมจริง จึงทำให้ไม่สามารถตรวจพบปัญหาก่อนนำระบบไปใช้งานได้
 
+## 5. การทดสอบระดับใดควรจับได้
+
+• Unit Testing ทดสอบการจัดการ Lock และการใช้ทรัพยากร CPU/Memory ภายใต้การทำงานพร้อมกัน
+
+• Integration Testing  ทดสอบการทำงานร่วมกันของ Networking Gateway กับ Exchange Online เมื่อมี Traffic จำนวนมากและเกิดการเปลี่ยนเส้นทางเครือข่าย
+
 ## แหล่งอ้างอิง
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
 
 - CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
+
 
 ## การใช้ AI
 
