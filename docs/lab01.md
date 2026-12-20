@@ -12,7 +12,11 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 ## แหล่งอ้างอิง
 
-- CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
+1. Microsoft – Preliminary Post Incident Report — รายงานสาเหตุและผลกระทบเบื้องต้น
+2. Microsoft 365 Post Incident Report — รายละเอียดการแก้ไขและผลกระทบ
+3. ThousandEyes – Technical Analysis — วิเคราะห์ปัญหาทางเครือข่าย
+4. Reuters — ข่าวเหตุการณ์และผลกระทบ
+5. BleepingComputer — วิเคราะห์ข้อบกพร่องของซอฟต์แวร์
 
 ## การใช้ AI
 
