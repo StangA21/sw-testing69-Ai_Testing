@@ -33,6 +33,8 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 • Integration Testing  ทดสอบการทำงานร่วมกันของ Networking Gateway กับ Exchange Online เมื่อมี Traffic จำนวนมากและเกิดการเปลี่ยนเส้นทางเครือข่าย
 
+นอกจากนี้ควรมี System Testing เพื่อจำลองการใช้งานจริงทั่วโลก รวมถึง Load Testing และ Failover Testing เพื่อดูว่าระบบยังทำงานได้หรือไม่เมื่อเซิร์ฟเวอร์บางส่วนไม่ตอบสนอง
+
 ## แหล่งอ้างอิง
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
