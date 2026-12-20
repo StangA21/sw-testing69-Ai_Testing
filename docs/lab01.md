@@ -11,11 +11,19 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 
 
 
+## 5. การทดสอบระดับใดควรจับได้
+
+• Unit Testing ทดสอบการจัดการ Lock และการใช้ทรัพยากร CPU/Memory ภายใต้การทำงานพร้อมกัน
+
+• Integration Testing  ทดสอบการทำงานร่วมกันของ Networking Gateway กับ Exchange Online เมื่อมี Traffic จำนวนมากและเกิดการเปลี่ยนเส้นทางเครือข่าย
+
+นอกจากนี้ควรมี System Testing เพื่อจำลองการใช้งานจริงทั่วโลก รวมถึง Load Testing และ Failover Testing เพื่อดูว่าระบบยังทำงานได้หรือไม่เมื่อเซิร์ฟเวอร์บางส่วนไม่ตอบสนอง
+
 ## แหล่งอ้างอิง
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
+- BleepingComputer (2026). Microsoft says months-old bug caused global Microsoft 365 outage, November 16, 2026.
 
-- CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
 
 ## การใช้ AI
 
