@@ -38,8 +38,7 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 ## แหล่งอ้างอิง
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
-
-- CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
+- BleepingComputer (2026). Microsoft says months-old bug caused global Microsoft 365 outage, November 16, 2026.
 
 
 ## การใช้ AI
