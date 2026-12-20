@@ -8,7 +8,7 @@
 
 Microsoft ประเมินว่ามี Windows ได้รับผลกระทบราว 8.5 ล้านเครื่อง ...
 
-(หัวข้อ 3 ถึง 5 เขียนต่อในรูปแบบเดียวกัน)
+## 3 Error, Defect และ Failure
 
 ## 4. ข้อบกพร่องหลุดจากขั้นไหนของ V-Model
 จากการวิเคราะห์เหตุการณ์ Microsoft 365 Outage โดยใช้หลักการ V-Model พบว่าข้อบกพร่องมีความเกี่ยวข้องกับขั้น Low Level Design เป็นหลัก เนื่องจากปัญหาเกิดจากการจัดการ Lock และทรัพยากรภายในซอฟต์แวร์ ซึ่งสามารถวิเคราะห์ตามขั้นตอนของ V-Model ได้ดังนี้
@@ -21,12 +21,29 @@ Microsoft ประเมินว่ามี Windows ได้รับผล�
 4. Integration Testing (การทดสอบการทำงานร่วมกัน)
 ตามหลัก V-Model ขั้น Integration Testing สัมพันธ์กับ High Level Design จึงควรทดสอบการทำงานร่วมกันระหว่าง Gateway, Exchange Online และระบบกระจาย Traffic โดยจำลองสถานการณ์ที่เซิร์ฟเวอร์บางส่วนไม่สามารถให้บริการได้ เพื่อทดสอบว่าระบบสามารถกระจายภาระงานและป้องกันความล้มเหลวต่อเนื่องได้หรือไม่
 สรุปการวิเคราะห์: กลุ่มเห็นว่าข้อบกพร่องหลักเกี่ยวข้องกับขั้น Low Level Design และควรตรวจพบในขั้น Unit Testing ส่วนปัญหาการกระจาย Traffic และความล้มเหลวต่อเนื่องเกี่ยวข้องกับ High Level Design และควรตรวจพบในขั้น Integration Testing ทั้งนี้ Microsoft มีการทำ Load Testing แล้ว แต่รูปแบบ Traffic และ Server SKU ที่ใช้ทดสอบไม่ครอบคลุมสภาพแวดล้อมจริง จึงทำให้ไม่สามารถตรวจพบปัญหาก่อนนำระบบไปใช้งานได้
+Error	ความผิดพลาดในการตัดสินใจหรือกระบวนการพัฒนา เช่น การทดสอบที่ไม่ครอบคลุมรูปแบบ Traffic และสภาพโหลดที่อาจเกิดขึ้นจริง
+
+Defect	ข้อบกพร่องภายในซอฟต์แวร์ที่เกี่ยวข้องกับ Lock Contention ทำให้เซิร์ฟเวอร์ใช้ทรัพยากร CPU และ Memory จนหมด
+
+Failure	ผู้ใช้ไม่สามารถเชื่อมต่อ Outlook และ Exchange Online ได้ ทำให้ส่งและรับอีเมลไม่ได้ตามปกติ
+
+
+
+
+## 5. การทดสอบระดับใดควรจับได้
+
+• Unit Testing ทดสอบการจัดการ Lock และการใช้ทรัพยากร CPU/Memory ภายใต้การทำงานพร้อมกัน
+
+• Integration Testing  ทดสอบการทำงานร่วมกันของ Networking Gateway กับ Exchange Online เมื่อมี Traffic จำนวนมากและเกิดการเปลี่ยนเส้นทางเครือข่าย
+
+นอกจากนี้ควรมี System Testing เพื่อจำลองการใช้งานจริงทั่วโลก รวมถึง Load Testing และ Failover Testing เพื่อดูว่าระบบยังทำงานได้หรือไม่เมื่อเซิร์ฟเวอร์บางส่วนไม่ตอบสนอง
 
 ## แหล่งอ้างอิง
+- BleepingComputer – Microsoft says months-old bug caused outage
 - Microsoft (2026). Post Incident Report for Microsoft 365, November 20, 2026.
 - Microsoft (2026). Preliminary Post Incident Report for Microsoft 365, November 15, 2026.
+- BleepingComputer (2026). Microsoft says months-old bug caused global Microsoft 365 outage, November 16, 2026.
 
-- CrowdStrike. (2024). External Technical Root Cause Analysis - Channel File 291.
 
 ## การใช้ AI
 
